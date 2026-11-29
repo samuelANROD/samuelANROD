@@ -1,3 +1,4 @@
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=120&section=header" width="100%" alt="">
 
 <div align="center">
@@ -14,13 +15,13 @@
 <tr>
 <td width="60%" valign="top">
 
-I'm a Software Engineering student interested in how computers, operating systems and software work at a deeper level.
+I'm a Software Engineering student interested in understanding how computers, operating systems and software work at a deeper level.
 
-My main focus is **cybersecurity**, especially offensive security and penetration testing: learning how systems operate, finding vulnerabilities and understanding how to secure them.
+I enjoy **Linux and systems programming**, especially operating systems, computer architecture, memory management and low-level development. Currently, I'm developing my skills in **Python, C and C++**, alongside algorithms and data structures.
 
-I love **Linux** and systems programming: distros, OS internals, computer architecture and memory management. Right now I'm sharpening **Python**, **C** and **C++**, plus algorithms and data structures.
+I'm also deeply interested in **mathematics, physics and astronomy**. I'm particularly fascinated by astrophysics, scientific computing and the use of programming to understand and analyze the universe.
 
-Outside of code, I'm fascinated by astronomy, physics and scientific computing. Long term, I want to explore where programming meets astrophysics.
+My long-term goal is to explore the intersection of software engineering and scientific research, especially **astronomical data analysis, observational astronomy, simulations and scientific software**.
 
 </td>
 <td width="40%" valign="top" align="center">
@@ -56,15 +57,18 @@ Outside of code, I'm fascinated by astronomy, physics and scientific computing. 
 
 ### interests
 
-**Cybersecurity** · Offensive Security, Penetration Testing, Network Security<br>
-**Systems & Computing** · Linux, Operating Systems, Computer Architecture, Low-level Programming<br>
-**Software Engineering** · Development, Algorithms, Problem Solving<br>
-**Science** · Astronomy, Physics, Scientific Computing
+**Scientific Computing** · Numerical Methods, Mathematical Modeling, Simulations
+
+**Astronomy & Astrophysics** · Observational Astronomy, Astrophysical Data Analysis, Space Science
+
+**Systems & Computing** · Linux, Operating Systems, Computer Architecture, Low-level Programming
+
+**Software Engineering** · Development, Algorithms, Data Structures, Problem Solving
 
 <div align="right">
 
 **SAMUEL ANACLETO RODRIGUES**<br>
-<sub>ENGINEERING · COMPUTING · SECURITY</sub><br>
+<sub>ENGINEERING · COMPUTING · SCIENCE</sub><br>
 <sub><i>Always learning. Always building.</i></sub>
 
 </div>
