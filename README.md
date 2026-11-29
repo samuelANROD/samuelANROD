@@ -54,10 +54,6 @@ Outside of code, I'm fascinated by astronomy, physics and scientific computing. 
 </tr>
 </table>
 
-### activity
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelANROD&layout=compact&bg_color=ffffff&title_color=111111&text_color=111111&hide_border=true&langs_count=8">
-
 ### interests
 
 **Cybersecurity** · Offensive Security, Penetration Testing, Network Security<br>
