@@ -1,6 +1,4 @@
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=120&section=header" width="100%" alt="">
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=3500&pause=1000&color=007BFF&center=true&vCenter=true&width=850&height=65&lines=Hi%2C+I+am+Samuel+Anacleto" alt="Hi, I am Samuel Anacleto">
@@ -72,5 +70,3 @@ My long-term goal is to explore the intersection of software engineering and sci
 <sub><i>Always learning. Always building.</i></sub>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=007BFF&height=100&section=footer&reversal=true" width="100%" alt="">
