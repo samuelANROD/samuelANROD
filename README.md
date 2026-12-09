@@ -10,23 +10,20 @@
 <a href="mailto:samuel.anacletorodrigues@gmail.com">email</a>
 </p>
 
-<p>I'm a Software Engineering student interested in understanding how computers, operating systems and software work at a deeper level.</p>
+<p>I'm a Software Engineering student interested in how computers, operating systems and software work at a deeper level.</p>
 
-<p>I enjoy <b>Linux and systems programming</b>, especially operating systems, computer architecture, memory management and low-level development. Currently, I'm developing my skills in <b>Python, C and C++</b>, alongside algorithms and data structures.</p>
+<p>I enjoy <b>Linux and systems programming</b>: operating systems, computer architecture, memory management and low-level development. I'm currently improving my skills in <b>Python, C and C++</b>, alongside algorithms and data structures.</p>
 
-<p>I'm also deeply interested in <b>mathematics, physics and astronomy</b>. I'm particularly fascinated by astrophysics, scientific computing and the use of programming to understand and analyze the universe.</p>
+<p>I'm also deeply interested in <b>mathematics, physics and astronomy</b>, especially astrophysics, scientific computing and using code to understand the universe.</p>
 
-<p>My long-term goal is to explore the intersection of software engineering and scientific research, especially <b>astronomical data analysis, observational astronomy, simulations and scientific software</b>.</p>
+<p>My goal is to bring software engineering and scientific research together, especially <b>astronomical data analysis, observational astronomy, simulations and scientific software</b>.</p>
 
-<p><b>interests</b></p>
-
-<p><b>Scientific Computing</b> · Numerical Methods, Mathematical Modeling, Simulations</p>
-
-<p><b>Astronomy &amp; Astrophysics</b> · Observational Astronomy, Astrophysical Data Analysis, Space Science</p>
-
-<p><b>Systems &amp; Computing</b> · Linux, Operating Systems, Computer Architecture, Low-level Programming</p>
-
-<p><b>Software Engineering</b> · Development, Algorithms, Data Structures, Problem Solving</p>
+<p>
+<b>Scientific Computing</b> · Numerical Methods, Mathematical Modeling, Simulations<br>
+<b>Astronomy &amp; Astrophysics</b> · Observational Astronomy, Astrophysical Data Analysis, Space Science<br>
+<b>Systems &amp; Computing</b> · Linux, Operating Systems, Computer Architecture, Low-level Programming<br>
+<b>Software Engineering</b> · Development, Algorithms, Data Structures, Problem Solving
+</p>
 
 </td>
 <td width="45%" valign="top" align="center">
