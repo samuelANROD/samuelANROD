@@ -51,7 +51,7 @@
 <img src="https://skillicons.dev/icons?i=git" width="56" height="56" alt="Git">
 <br>
 <img src="https://skillicons.dev/icons?i=github" width="56" height="56" alt="GitHub">
-<img src="https://skillicons.dev/icons?i=vim" width="56" height="56" alt="Vim">
+<img src="https://skillicons.dev/icons?i=vscodium" width="56" height="56" alt="VSCodium">
 <img src="https://skillicons.dev/icons?i=neovim" width="56" height="56" alt="Neovim">
 <img src="https://skillicons.dev/icons?i=pycharm" width="56" height="56" alt="PyCharm">
 
