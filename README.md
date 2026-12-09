@@ -1,8 +1,8 @@
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="55%" valign="top">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&duration=3500&pause=1000&color=FFFFFF&center=false&vCenter=true&width=460&height=55&lines=Hi%2C+I+am+Samuel+Anacleto" alt="Hi, I am Samuel Anacleto">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&duration=3500&pause=1000&color=FFFFFF&center=false&vCenter=true&width=420&height=55&lines=Hi%2C+I+am+Samuel+Anacleto" alt="Hi, I am Samuel Anacleto">
 
 <p>
 <a href="https://github.com/samuelANROD">github</a> ·
@@ -29,40 +29,29 @@
 <p><b>Software Engineering</b> · Development, Algorithms, Data Structures, Problem Solving</p>
 
 </td>
-<td width="40%" valign="top" align="center">
+<td width="45%" valign="top" align="center">
 
 <img src="idontknow.jpg" width="100%" alt="idontknow">
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=python" width="56" height="56" alt="Python">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="56" height="56" alt="NumPy">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="56" height="56" alt="Matplotlib">
-<img src="https://raw.githubusercontent.com/astropy/astropy-logo/main/astropy_logo_notext.svg" width="56" height="56" alt="Astropy">
-<br>
-<img src="https://skillicons.dev/icons?i=c" width="56" height="56" alt="C">
-<img src="https://skillicons.dev/icons?i=cpp" width="56" height="56" alt="C++">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gcc/gcc-original.svg" width="56" height="56" alt="GCC">
-<img src="https://skillicons.dev/icons?i=cmake" width="56" height="56" alt="CMake">
-<br>
-<img src="https://skillicons.dev/icons?i=linux" width="56" height="56" alt="Linux">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" width="56" height="56" alt="NixOS">
-<img src="https://skillicons.dev/icons?i=bash" width="56" height="56" alt="Bash">
-<img src="https://skillicons.dev/icons?i=git" width="56" height="56" alt="Git">
-<br>
-<img src="https://skillicons.dev/icons?i=github" width="56" height="56" alt="GitHub">
-<img src="https://skillicons.dev/icons?i=vscodium" width="56" height="56" alt="VSCodium">
-<img src="https://skillicons.dev/icons?i=neovim" width="56" height="56" alt="Neovim">
-<img src="https://skillicons.dev/icons?i=pycharm" width="56" height="56" alt="PyCharm">
 
 </td>
 </tr>
 </table>
 
-<div align="right">
-
-**SAMUEL ANACLETO RODRIGUES**<br>
-<sub>ENGINEERING · COMPUTING · SCIENCE</sub><br>
-<sub><i>Always learning. Always building.</i></sub>
-
-</div>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python" width="44" height="44" alt="Python">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib">
+<img src="https://raw.githubusercontent.com/astropy/astropy-logo/main/astropy_logo_notext.svg" width="44" height="44" alt="Astropy">
+<img src="https://skillicons.dev/icons?i=c" width="44" height="44" alt="C">
+<img src="https://skillicons.dev/icons?i=cpp" width="44" height="44" alt="C++">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gcc/gcc-original.svg" width="44" height="44" alt="GCC">
+<img src="https://skillicons.dev/icons?i=cmake" width="44" height="44" alt="CMake">
+<img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" width="44" height="44" alt="NixOS">
+<img src="https://skillicons.dev/icons?i=bash" width="44" height="44" alt="Bash">
+<img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git">
+<img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub">
+<img src="https://skillicons.dev/icons?i=vim" width="44" height="44" alt="Vim">
+<img src="https://skillicons.dev/icons?i=neovim" width="44" height="44" alt="Neovim">
+<img src="https://skillicons.dev/icons?i=pycharm" width="44" height="44" alt="PyCharm">
+</p>
