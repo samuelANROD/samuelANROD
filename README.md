@@ -51,7 +51,7 @@
 <img src="https://skillicons.dev/icons?i=bash" width="44" height="44" alt="Bash">
 <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git">
 <img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub">
-<img src="https://skillicons.dev/icons?i=vim" width="44" height="44" alt="Vim">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscodium/vscodium-original.svg" width="44" height="44" alt="VSCodium">
 <img src="https://skillicons.dev/icons?i=neovim" width="44" height="44" alt="Neovim">
 <img src="https://skillicons.dev/icons?i=pycharm" width="44" height="44" alt="PyCharm">
 </p>
