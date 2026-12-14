@@ -18,74 +18,37 @@
 
 <p>My goal is to bring software engineering and scientific research together, especially <b>astronomical data analysis, observational astronomy, simulations and scientific software</b>.</p>
 
-</td>
-<td width="45%" valign="middle" align="center">
+<p>
+<b>Scientific Computing</b> · Numerical Methods, Mathematical Modeling, Simulations<br>
+<b>Astronomy &amp; Astrophysics</b> · Observational Astronomy, Astrophysical Data Analysis, Space Science<br>
+<b>Systems &amp; Computing</b> · Linux, Operating Systems, Computer Architecture, Low-level Programming<br>
+<b>Software Engineering</b> · Development, Algorithms, Data Structures, Problem Solving
+</p>
 
-<img src="idontknow.jpg" width="100%" alt="International Space Station">
+</td>
+<td width="45%" valign="top" align="center">
+
+<img src="idontknow.jpg" width="100%" alt="idontknow">
 
 </td>
 </tr>
 </table>
 
-<h3 align="center">Areas of interest</h3>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<b>Scientific Computing</b><br>
-Numerical Methods, Mathematical Modeling, Simulations
-
-</td>
-<td width="50%" valign="top">
-
-<b>Astronomy &amp; Astrophysics</b><br>
-Observational Astronomy, Astrophysical Data Analysis, Space Science
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<b>Systems &amp; Computing</b><br>
-Linux, Operating Systems, Computer Architecture, Low-level Programming
-
-</td>
-<td width="50%" valign="top">
-
-<b>Software Engineering</b><br>
-Development, Algorithms, Data Structures, Problem Solving
-
-</td>
-</tr>
-</table>
-
-<h3 align="center">Tech stack</h3>
-
-<p align="center"><sub>LANGUAGES</sub></p>
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python">
-<img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C">
-<img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++">
-<img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash">
-</p>
-
-<p align="center"><sub>SCIENCE &amp; DATA</sub></p>
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib">
-<img src="https://raw.githubusercontent.com/astropy/astropy-logo/main/astropy_logo_notext.svg" width="48" height="48" alt="Astropy">
-</p>
-
-<p align="center"><sub>SYSTEMS &amp; TOOLS</sub></p>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" width="48" height="48" alt="NixOS">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gcc/gcc-original.svg" width="48" height="48" alt="GCC">
-<img src="https://skillicons.dev/icons?i=cmake" width="48" height="48" alt="CMake">
-<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git">
-<img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscodium/vscodium-original.svg" width="48" height="48" alt="VSCodium">
-<img src="https://skillicons.dev/icons?i=neovim" width="48" height="48" alt="Neovim">
-<img src="https://skillicons.dev/icons?i=pycharm" width="48" height="48" alt="PyCharm">
+<img src="https://skillicons.dev/icons?i=python&theme=light" width="44" height="44" alt="Python">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib">
+<img src="https://raw.githubusercontent.com/astropy/astropy-logo/main/astropy_logo_notext.svg" width="44" height="44" alt="Astropy">
+<img src="https://skillicons.dev/icons?i=c&theme=light" width="44" height="44" alt="C">
+<img src="https://skillicons.dev/icons?i=cpp&theme=light" width="44" height="44" alt="C++">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gcc/gcc-original.svg" width="44" height="44" alt="GCC">
+<img src="https://skillicons.dev/icons?i=cmake&theme=light" width="44" height="44" alt="CMake">
+<img src="https://skillicons.dev/icons?i=linux&theme=light" width="44" height="44" alt="Linux">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" width="44" height="44" alt="NixOS">
+<img src="https://skillicons.dev/icons?i=bash&theme=light" width="44" height="44" alt="Bash">
+<img src="https://skillicons.dev/icons?i=git&theme=light" width="44" height="44" alt="Git">
+<img src="https://skillicons.dev/icons?i=github&theme=light" width="44" height="44" alt="GitHub">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscodium/vscodium-original.svg" width="44" height="44" alt="VSCodium">
+<img src="https://skillicons.dev/icons?i=neovim&theme=light" width="44" height="44" alt="Neovim">
+<img src="https://skillicons.dev/icons?i=pycharm&theme=light" width="44" height="44" alt="PyCharm">
 </p>
