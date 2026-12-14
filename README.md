@@ -1,6 +1,8 @@
-<div align="center">
+<table>
+<tr>
+<td width="55%" valign="top">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=30&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=60&lines=Hi%2C+I+am+Samuel+Anacleto" alt="Hi, I am Samuel Anacleto">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&duration=3500&pause=1000&color=FFFFFF&center=false&vCenter=true&width=420&height=55&lines=Hi%2C+I+am+Samuel+Anacleto" alt="Hi, I am Samuel Anacleto">
 
 <p>
 <a href="https://github.com/samuelANROD">github</a> ·
@@ -8,38 +10,22 @@
 <a href="mailto:samuel.anacletorodrigues@gmail.com">email</a>
 </p>
 
-<p>
-<b>Software Engineering student</b><br>
-Linux · Systems · Scientific Computing · Astronomy
-</p>
+<p>I'm a Software Engineering student interested in how computers, operating systems and software work at a deeper level.</p>
 
-<br>
+<p>I enjoy <b>Linux and systems programming</b>: operating systems, computer architecture, memory management and low-level development. I'm currently improving my skills in <b>Python, C and C++</b>, alongside algorithms and data structures.</p>
 
-<img src="idontknow.jpg" width="340" alt="idontknow">
+<p>I'm also deeply interested in <b>mathematics, physics and astronomy</b>, especially astrophysics, scientific computing and using code to understand the universe.</p>
 
-</div>
+<p>My goal is to bring software engineering and scientific research together, especially <b>astronomical data analysis, observational astronomy, simulations and scientific software</b>.</p>
 
-<br>
+</td>
+<td width="45%" valign="middle" align="center">
 
-<h3 align="center">About me</h3>
+<img src="idontknow.jpg" width="100%" alt="International Space Station">
 
-<p align="center">
-I'm a Software Engineering student interested in how computers, operating systems and software work at a deeper level.
-</p>
-
-<p align="center">
-I enjoy <b>Linux and systems programming</b>: operating systems, computer architecture, memory management and low-level development. I'm currently improving my skills in <b>Python, C and C++</b>, alongside algorithms and data structures.
-</p>
-
-<p align="center">
-I'm also deeply interested in <b>mathematics, physics and astronomy</b>, especially astrophysics, scientific computing and using code to understand the universe.
-</p>
-
-<p align="center">
-My goal is to bring software engineering and scientific research together, especially <b>astronomical data analysis, observational astronomy, simulations and scientific software</b>.
-</p>
-
-<br>
+</td>
+</tr>
+</table>
 
 <h3 align="center">Areas of interest</h3>
 
@@ -73,8 +59,6 @@ Development, Algorithms, Data Structures, Problem Solving
 </td>
 </tr>
 </table>
-
-<br>
 
 <h3 align="center">Tech stack</h3>
 
