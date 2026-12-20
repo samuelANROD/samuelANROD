@@ -2,22 +2,22 @@
 
 [GitHub](https://github.com/samuelANROD) · [LinkedIn](https://www.linkedin.com/in/samuel-anacleto-rodrigues-a61abb407) · [Email](mailto:samuelanacletorodrigues@gmail.com)
 
-```cpp
-Developer samuel = Developer::builder()
+```java
+Developer samuel = Developer.builder()
     .name("Samuel Anacleto Rodrigues")
     .education("Software Engineering (3rd semester)")
     .location("Brazil (GMT-3)")
     .englishLevel("B2 (Upper Intermediate)")
-    .languages({"Python", "C", "C++"})
-    .tools({"Linux", "GCC", "CMake", "Git", "Bash"})
+    .languages(List.of("Python", "C", "C++"))
+    .tools(List.of("Linux", "GCC", "CMake", "Git", "Bash"))
     .favoriteDistro("NixOS")
-    .editors({"Neovim", "VSCodium"})
-    .systems({"Operating Systems", "Computer Architecture",
-              "Memory Management", "Low-level Programming"})
-    .science({"Astrophysics", "Observational Astronomy",
-              "Scientific Computing", "Simulations"})
-    .currentlyLearning({"NumPy", "Matplotlib", "Astropy",
-                        "Algorithms", "Data Structures"})
+    .editors(List.of("Neovim", "VSCodium"))
+    .systems(List.of("Operating Systems", "Computer Architecture",
+                     "Memory Management", "Low-level Programming"))
+    .science(List.of("Astrophysics", "Observational Astronomy",
+                     "Scientific Computing", "Simulations"))
+    .currentlyLearning(List.of("NumPy", "Matplotlib", "Astropy",
+                               "Algorithms", "Data Structures"))
     .lookingFor("Internships in scientific computing or systems")
     .goal("Bring software engineering and scientific research together")
     .motto("Understand the machine, then understand the universe.")
