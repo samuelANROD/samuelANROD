@@ -17,7 +17,8 @@ Developer samuel = Developer.builder()
     .science(List.of("Astrophysics", "Observational Astronomy",
                      "Scientific Computing", "Simulations"))
     .currentlyLearning(List.of("NumPy", "Matplotlib", "Astropy",
-                               "Algorithms", "Data Structures"))
+                               "Algorithms", "Data Structures,
+                               C++ STL, julia, fortran"))
     .lookingFor("Internships in scientific computing or systems")
     .goal("Bring software engineering and scientific research together")
     .motto("Understand the machine, then understand the universe.")
