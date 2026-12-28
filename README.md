@@ -19,7 +19,7 @@ samuel.tools = List.of(
     "CMake", "Git", "Bash"
 );
 
-samuel.editors = List.of("Neovim", "VSCodium");
+samuel.editors = List.of("Neovim", "VSCodium", "Vim");
 
 samuel.interests = List.of(
     "Scientific Computing",
